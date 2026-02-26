@@ -6,31 +6,27 @@ Samara C++ library with R bindings
 The documentation is here :
 https://umr-agap.cirad.fr/en/research/scientific-teams/samara-model
 
-## Install from cran
+## Installation with conda (recommanded)
 
-- install.packages("samara")
+### Install conda:
+[Conda](https://conda.io) is a package manager that can be installed on Linux, Windows, and Mac.
+If you have not yet installed conda on your computer, we recommand to install [miniforge](https://github.com/conda-forge/miniforge), 
+you can find instructions and installers in the previous page or in [conda-forge.org](https://conda-forge.org/download/).
 
-## Build from project
 
-- install R 
-- open Rproj with RStudio 
-- build it 
-
-### Installation with conda
-
-Create a conda enironment with R 
-- conda create -n samara -c conda-forge "r-base ==3.6.3"
-- conda activate samara
-- conda install rstudio r-rodbc r-rcpp r-gdata r-stringr -c conda-forge
-
-After cloning the repository
+### Create a conda enironment with R
 ```bash
-git clone https://github.com/PAMDeveloper/rSamara
+conda create -n samara -c conda-forge rstudio-desktop r-rodbc r-rcpp r-gdata r-stringr
+conda activate samara
+```
+
+### Clone the repository and Install R samara 
+```bash
+git clone https://github.com/PhenomenModel/rSamara.git
 cd rSamara
 rstudio rSamara.RProj
 ```
-
-Then build and install it from the GUI.
+From the gui: **Build** then **Install package**
 
 ## Layout
 
