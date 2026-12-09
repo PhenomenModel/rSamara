@@ -6,7 +6,7 @@ Samara C++ library with R bindings
 The documentation is here :
 https://umr-agap.cirad.fr/en/research/scientific-teams/samara-model
 
-## Installation with conda (recommanded)
+## Installation with conda (recommanded for Linux)
 
 ### Install conda:
 [Conda](https://conda.io) is a package manager that can be installed on Linux, Windows, and Mac.
@@ -27,6 +27,24 @@ cd rSamara
 rstudio rSamara.RProj
 ```
 From the gui: **Build** then **Install package**
+
+## Installation  for Windows
+unfortunately rstudio-desktop is not available for windows in conda.
+So for windows direct installation is required.
+
+### R environment
+- Install first R from [CRAN](https://cran.r-project.org/bin/windows/base/), click on the first download link
+- Install Rtools for building following [CRAN link](https://cran.rstudio.com/bin/windows/Rtools/)
+- Install [RStudio](https://posit.co/products/open-source/rstudio)
+
+### Clone the repository and Install R samara 
+```bash
+git clone https://github.com/PhenomenModel/rSamara.git
+cd rSamara
+rstudio rSamara.RProj
+```
+
+Install Rcpp package, in `console` run `install.packages('Rcpp')` then from the gui: **Build** then **Install package** 
 
 ## Layout
 
